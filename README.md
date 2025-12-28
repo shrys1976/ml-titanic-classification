@@ -1,0 +1,1 @@
+predict a classification- survival or deceased for titanic dataset
